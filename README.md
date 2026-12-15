@@ -71,3 +71,4 @@ Drag the clip into the Sampler channel, open the channel wrapper and select Tool
 FL Studio, Fruity Loops, Image-Line and Producer Edition are trademarks of Image Line Software BV. Windows is a trademark of Microsoft Corporation. This page is an independent release-notes reference and is not affiliated with or endorsed by Image Line Software BV.
 
 <!-- m:52eafaa033 -->
+
